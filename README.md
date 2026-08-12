@@ -152,7 +152,7 @@ python exp2a.py
 
 ## 📌 Course
 
-**Course Code:** CS3502
+**Course Code:** CS4503
 
 **Course:** Data Analytics and Visualization Laboratory
 
