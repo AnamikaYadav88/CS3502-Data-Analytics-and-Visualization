@@ -1,4 +1,4 @@
-# 📊 CS3502 – Data Analytics and Visualization
+# 📊 CS4503 – Data Analytics and Visualization
 
 This repository contains the Python programs, datasets, and outputs developed as part of the **CS3502 - Data Analytics and Visualization (DAV) Laboratory**. The experiments demonstrate various data analysis, visualization, statistical analysis, and machine learning techniques using Python.
 
